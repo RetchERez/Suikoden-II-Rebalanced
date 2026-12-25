@@ -112,9 +112,9 @@ Apply **clean original → Rebalanced → optional upstream tool**, keeping **Ki
 
 ## Screenshots
 
-The existing [16-photo gallery](media/README.md) and **eight-photo 9:16 collage** are a **v1.1 archive**, captured in Linux with normal controller input. They may contain location spoilers and older rune values; use the v1.4 values above. No new images or GIFs accompany this release.
+Browse the [15 fresh v1.4 screenshots](media/v1.4/README.md) or [download the screenshot ZIP](https://github.com/RetchERez/Suikoden-II-Rebalanced/releases/download/v1.4/Suikoden-II-Rebalanced-v1.4-Screenshots.zip). The new native Linux captures cover locations, dialogue, menus and battle at their original 320×240 resolution. They contain location spoilers.
 
-![Eight-photo portrait collage — v1.1 archive](media/Suikoden-II-Rebalanced-v1.1-Photo-Collage.png)
+The [older v1.1 gallery](media/ARCHIVE-v1.1.md) remains available separately.
 
 ## Credits and feedback
 

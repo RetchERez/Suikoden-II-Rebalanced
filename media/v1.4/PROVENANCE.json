@@ -1,0 +1,117 @@
+{
+  "version": "v1.4",
+  "image_sha256": "d266e4c27f1d1e5eb24e742d9e8dc7031b1725655e3563b37d51300be113debf",
+  "platform": "Linux Beetle PSX 0.9.44.1",
+  "native_dimensions": [
+    320,
+    240
+  ],
+  "method": "New native video callbacks, normal controller inputs, ordinary copied saves, lossless PNG encoding; game pixels unaltered",
+  "photos": [
+    {
+      "file": "01-Ryube-Village.png",
+      "caption": "Ryube Village streets",
+      "png_sha256": "ba887ca383db8aa8b878b1338c99ee53ea7b6e3ff6f28279673f25ead25b0576",
+      "RGB_sha256": "f30d60a4015159df5a14e2ba298df4b62e31fd02894d7cac2761759bfde31dfd",
+      "native_frame": 5390
+    },
+    {
+      "file": "02-Sindar-Entrance.png",
+      "caption": "Sindar Ruins entrance and Journeyman Crystal",
+      "png_sha256": "b2d8ea701e239e3a36661a6c3cdc8c74dab9f1ed4f02d17ce5abdb3c11bb23ee",
+      "RGB_sha256": "4db32b01919c78203e070739f17b673c7e80936958240246186baa9c2c43fef6",
+      "native_frame": 6670
+    },
+    {
+      "file": "03-Sindar-Equipment.png",
+      "caption": "Riou equipment menu at the Sindar Ruins",
+      "png_sha256": "075b462cfe0d19a6c445168ff5d9284b3a444874da6584551f80adacc8458e41",
+      "RGB_sha256": "a0ee5be1907cb5ddd53f9f73fc4ef68495ed17c8e3bf2dde99da75843f2b118c",
+      "native_frame": 7280
+    },
+    {
+      "file": "04-Cave-of-Wind.png",
+      "caption": "Cave of Wind entrance",
+      "png_sha256": "801f4b0fe49facdbfbf4da8b2b89905d0a99bb0fcebe003128219b169c5a1885",
+      "RGB_sha256": "e6b09bfa3c10ef00d5753973b9442ab04c39364deead7c8c8e058b3d748482dd",
+      "native_frame": 5370
+    },
+    {
+      "file": "05-Kuskus-Waterfront.png",
+      "caption": "Kuskus waterfront and boat",
+      "png_sha256": "be4f28ed88d95f4fb396d9e437a463643b104c8b66b778b463356f6d973abcbc",
+      "RGB_sha256": "ef7ecdcf2f23aac32047dc7f26a288cbabdd7ba7252bcf95479d058768759534",
+      "native_frame": 7010
+    },
+    {
+      "file": "06-Shiro-Party.png",
+      "caption": "Normal Leona party assembly with Riou and Shiro in the active party.",
+      "png_sha256": "2b7748b95786221cbf7c71803e9df4b2d50237470eef42f79f13d88bd38d7b16",
+      "RGB_sha256": "a0518e021c6f0c197b296767090d143ada5b4c7cd4461ebed217b04ac61a83c7",
+      "native_frame": 22852
+    },
+    {
+      "file": "07-Three-Listening-Crystals.png",
+      "caption": "Three separate Mindfulness entries in Special inventory (native Listening Crystal key-item label).",
+      "png_sha256": "8c1ee782fe4a6e38c651b34737d898fbb0ab7d68f7ae3cc8ba98248f1393ec92",
+      "RGB_sha256": "9323904230676405c2903d26596bf91736fd794a842a73ec33c7b332673d1e83",
+      "native_frame": 6120
+    },
+    {
+      "file": "08-Viki-Teleportation.png",
+      "caption": "Viki teleport list with Forest Path (Greenhill-Matilda) selected.",
+      "png_sha256": "3a74a23d6b0188c484ffd17fdd9e0fd0fd02be7e40d4fc3ba2a533f09a9b02dd",
+      "RGB_sha256": "9e632d4c3e89f73dd1600d52840831b64757d731c20d046e7fe61cb87fb9da40",
+      "native_frame": 27160
+    },
+    {
+      "file": "09-Forest-Village-Inn.png",
+      "caption": "Forest Village inn after ordinary gift save and fresh cold boot.",
+      "png_sha256": "33688a22bfcb58e63030690ce1fe578cfdb535db836555e04354dfafa5941997",
+      "RGB_sha256": "1e7979558438327a8199c1a7e1402b7123612e210d5e3bbe131c878c9d0a7972",
+      "native_frame": 5840
+    },
+    {
+      "file": "10-Forest-Path.png",
+      "caption": "Greenhill-Matilda forest after actual Badeaux gift.",
+      "png_sha256": "37b9ddbb664a5c1d19d230e67b1fab25cf03d9ab521f6debabfe2755e250249f",
+      "RGB_sha256": "9e5ac3fd32d8f67f75e511518332161f6c3090611951b2b0c3f6cf3ecb00acac",
+      "native_frame": 41520
+    },
+    {
+      "file": "11-Crom-Street.png",
+      "caption": "Crom village street",
+      "png_sha256": "18db50f008e1fe22874074554182ab69d2426b07f5cb21044dd0644bc85395b0",
+      "RGB_sha256": "527f48762720934bf0997f6f549dd1e51a011564a1ed8f0650344ed36b4ed13a",
+      "native_frame": 6840
+    },
+    {
+      "file": "12-Riou-Strength.png",
+      "caption": "Riou's Strength status screen in Crom",
+      "png_sha256": "3b5790f434849da13cae6502271a8cc1f166bd8a5a9cae7f959961c49fa9effe",
+      "RGB_sha256": "38bbaab30bb3f5047449c7c0816a38c5df1b562da70789765e17cf2266b1f8da",
+      "native_frame": 7344
+    },
+    {
+      "file": "13-Greenhill-Garden.png",
+      "caption": "Greenhill garden and stone paths",
+      "png_sha256": "d622ab5eeb5b092025b623f6a21fadd0db23e363a3b4c8f94329f6203f2e2616",
+      "RGB_sha256": "96fe22d4285299881ed1a5ee6214bfc27af7ca38f5ad3d2602ef298df6aa23e3",
+      "native_frame": 5856
+    },
+    {
+      "file": "14-Greenhill-Battle.png",
+      "caption": "A genuine Highlands encounter near Greenhill",
+      "png_sha256": "a213e87d65fcc2c106c38d43a10202dc561bedcbb8820b168271e28a1e507504",
+      "RGB_sha256": "f18157ca2dffc203cae3c97ce9810f7af15d7372e5efa91bd38c4e10be465310",
+      "native_frame": 7000
+    },
+    {
+      "file": "15-LRenouille-Castle.png",
+      "caption": "L'Renouille castle hall",
+      "png_sha256": "40d30bc05cfbfa77ad5f5b949b89f79719de6a74e4b61ffa466a8c5cf43c83d0",
+      "RGB_sha256": "c49b4c4fdc60f0dcd901017d0826331ba00de930f7a7348412d5a2454994b07a",
+      "native_frame": 6128
+    }
+  ]
+}
