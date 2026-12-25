@@ -2,6 +2,24 @@
 
 By RetchERezzed
 
+## v1.4 — 2026-12-24
+
+- Changed Badeaux's original award from two to three Listening Crystals and updated its existing gift message
+- Added the minimal native availability check needed to spend all three, retaining old zero-/one-/two-key behavior and all other recruitment guards
+- Kept the one-time gift and native inventory boundaries; saves that already collected it are not retroactively topped up
+- Retained every v1.3 balance, Clive, Kindness, spelling/Potch/HQ and music edit
+- Verified 1,226 guarded logical edits, 4,243 canonical XA sectors, unchanged standalone layout and every unlisted raw byte
+- Verified deterministic 132,161-byte xdelta and exact clean-source decode
+- Independent native instruction review passed 13,576 flag-handler cases, 360 dispatcher cases and 31 consumer sequences across VE02, VG02 and VH10
+- **Full GS2 Bug Fix Patch v2.02.078 compatibility**: rechecked default Linux composition across 1,090 files, 17 tables and 35 PPFs, retaining all 1,226 Rebalanced edits; current combined image passed ordinary post-event cold load, retained flags/party and field movement
+- Verified Badeaux's actual three-crystal award with normal Shiro party assembly, ordinary inn save, fresh native cold load and field movement in Linux Beetle with supplied SCPH-5501 firmware; original cards remained unchanged
+- Completed Shiki's third cookoff, quality100, 46-36 win, special post-win story and field movement on v1.3 and final v1.4; retained the original forty-minute cooldown and added no cooking repair because the reported hang was not reproduced
+- Kept all-three-consumption-route evidence explicitly native-instruction based; a complete multi-beast recruitment campaign, every cooking scenario and full campaign remain unverified
+
+Standalone patched BIN: `d266e4c27f1d1e5eb24e742d9e8dc7031b1725655e3563b37d51300be113debf`
+
+xdelta: `844ef181662874846619d68c00b09cd28bd95a89e3ddbb78abac2d4f106aade5`, 132,161 bytes
+
 ## v1.3 — 2026-11-27
 
 - Added canonical CD-XA metadata repairs for Annallee Song, War Theme 1, War Theme 3 and Chant Song: 4,243 existing sectors receive duplicate file-number corrections and derived Form2 EDCs; audio samples and executable song filters remain unchanged

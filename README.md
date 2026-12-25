@@ -1,12 +1,47 @@
-# Suikoden II: Rebalanced v1.3
+# Suikoden II: Rebalanced v1.4
 
 By RetchERezzed
 
-[Download v1.3](https://github.com/RetchERez/Suikoden-II-Rebalanced/releases/download/v1.3/Suikoden-II-Rebalanced-v1.3.zip)
+[Download v1.4](https://github.com/RetchERez/Suikoden-II-Rebalanced/releases/download/v1.4/Suikoden-II-Rebalanced-v1.4.zip)
 
 A combat rebalance for the original USA PlayStation release, intended to make more party choices useful while keeping resource management relevant.
 
-## New in v1.3
+## New in v1.4
+
+Badeaux's original award now attempts to grant three Listening Crystals instead
+of two, using the existing key-item allocator and insertion function. The gift
+message now reads "Received three Listening Crystals."
+
+The native availability check defers clearing the selected availability bit
+on first use while at least three crystals remain. Consumption takes three to two,
+two to one and one to zero. Existing zero-, one- and two-crystal saves keep the
+original behavior. No new save flag, counter, inventory slot or duplicate-award
+mechanism is added. Existing full-inventory/partial-grant behavior is retained;
+leave at least three key-item slots free before receiving the gift.
+
+This applies when the original gift has not yet been collected. It does not add
+a crystal retroactively to saves that already received Badeaux's reward. It
+does not bypass other beast-specific story, party, choice or recruitment guards.
+
+CURRENT v1.4 NATIVE CHECKS
+
+Badeaux's actual three-crystal award passed in native Linux Beetle with the
+supplied SCPH-5501 firmware. Normal party assembly put Shiro beside Riou; the
+original recruitment event granted three crystals and set its one-time flags.
+An ordinary Forest Village inn save, fresh emulator/BIOS/disc startup and normal
+file load retained all three, the recruitment flags and working field movement.
+The original downloaded card was preserved. Full three-beast recruitment routes
+were not played; their 3 -> 2 -> 1 -> 0 consumption protocol is separately
+verified with actual native instructions, as described below.
+
+The reported Shiki hang was not reproduced on the selected ordinary checkpoint.
+Paired Linux Beetle runs on v1.3 and final v1.4 completed the third cookoff,
+quality100, judging46-36, victory, Shiki's special post-contest story and normal
+field movement. The original forty-minute challenge cooldown is unchanged.
+No freeze-specific cooking repair was added. These selected runs do not diagnose
+the reporter's unknown save/emulator/build or certify every cooking scenario.
+
+## Retained from v1.3
 
 - Repairs missing Annallee Song, War Theme 1, War Theme 3 and Chant Song playback using canonical CD-XA metadata corrections. The existing audio samples and executable song filters are unchanged
 - Returns Meg’s Trick to **300% once per battle** and Millie’s Groundhog to **200% once per battle**. These stronger opening attacks trade away v1.2’s unlimited weaker casts; they are not a universal sustained-damage increase
@@ -23,7 +58,7 @@ Enemy and boss numbers are unchanged. The encounter review remains a bounded evi
 - The signed negative-Kindness repair, retaining its normal attack penalty; two Headquarters exit-preload repairs; 64 Mercenary Soldier label corrections
 - Reviewed spelling, rune help, Potch capitalization/spacing and money-window clipping repairs. This is not a full retranslation
 
-[CHANGELOG.md](CHANGELOG.md) preserves earlier release history. The packaged `README_EVERY_CHANGE.txt` lists every exact vanilla-to-v1.3 edit.
+[CHANGELOG.md](CHANGELOG.md) preserves earlier release history. The packaged `README_EVERY_CHANGE.txt` lists every exact vanilla-to-v1.4 edit.
 
 ## Install and saves
 
@@ -31,15 +66,33 @@ Use your own legally sourced, untouched USA **SLUS-00958**, single-track **MODE2
 
 `acf1c55394797c4ef33bdb297cb4fcdefeb4885be84928ed5a82a0d7d3fcd472`
 
-Apply the complete v1.3 xdelta to that clean original, including when upgrading from an earlier Rebalanced release. Use a new output BIN; copy the original CUE, change only its `FILE` filename to the new BIN, retain its `TRACK`/`INDEX` lines and launch the copied CUE. Keep the original and save backups. Other regions/revisions, prepatched images and CHDs are unsupported patch inputs. The packaged `README.txt` contains the xdelta commands.
+Apply the complete v1.4 xdelta to that clean original, including when upgrading from an earlier Rebalanced release. Use a new output BIN; copy the original CUE, change only its `FILE` filename to the new BIN, retain its `TRACK`/`INDEX` lines and launch the copied CUE. Keep the original and save backups. Other regions/revisions, prepatched images and CHDs are unsupported patch inputs. The packaged `README.txt` contains the xdelta commands.
 
-The release ZIP contains exactly `Suikoden-II-Rebalanced-v1.3.xdelta`, `README.txt` and `README_EVERY_CHANGE.txt`. No ROM, BIOS, emulator, save or game audio is distributed.
+The release ZIP contains exactly `Suikoden-II-Rebalanced-v1.4.xdelta`, `README.txt` and `README_EVERY_CHANGE.txt`. No ROM, BIOS, emulator, save or game audio is distributed.
 
-A new game is recommended for the complete rebalance. Vanilla saves keep their embedded growth/rune-slot table and already earned stats; patching the disc does not migrate either. Correctly migrated Rebalanced saves need no new table migration in v1.3. Migration tools are not included. Restart the emulator and use normal saves rather than carrying save states across versions.
+A new game is recommended for the complete rebalance. Vanilla saves keep their embedded growth/rune-slot table and already earned stats; patching the disc does not migrate either. Correctly migrated Rebalanced saves need no new table migration in v1.4. Migration tools are not included. Restart the emulator and use normal saves rather than carrying save states across versions.
 
 ## Verification and limits
 
-The patch encodes deterministically and decodes to the exact patched BIN. All **1,215 logical edits** and **4,243 XA sector repairs** are guarded; whole-disc checks verify checksums, unchanged standalone layout and every unlisted raw byte.
+The v1.4 release passes independent native-instruction checks: 13,576 flag
+handler cases, 360 actual-dispatcher cases and 31 consumer sequences across all
+three affected area modules. These check the actual native grant/allocator/item
+insertion/removal and 3 -> 2 -> 1 -> 0 progression, plus legacy inventory paths.
+Synthetic scene objects in instruction tests do not substitute for campaign play.
+The compacted flag handlers reuse only their original executable code region;
+native entrypoints, dispatch pointers and save format remain unchanged.
+
+The optional full default GS2 composition was rechecked on v1.4 across 1,090
+payloads, 17 tables and 35 PPFs, retaining all 1,226 Rebalanced edits. The exact
+combined image cold-loaded an ordinary post-Radat card in headless Linux
+PCSX-Redux/OpenBIOS, retained quest flags/party and allowed field movement.
+All campaign card blocks stayed identical. The owned emulator was deliberately
+stopped and reaped after the completed observations. This is a bounded cold-load
+regression, not a new full quest/boss run or Windows-installer certification.
+
+The patch encodes deterministically and decodes to the exact patched BIN. All **1,226 logical edits** and **4,243 XA sector repairs** are guarded; whole-disc checks verify checksums, unchanged standalone layout and every unlisted raw byte.
+
+The following observations were collected on v1.3; v1.4 retains those mechanics and assets.
 
 Native Linux tests observed Meg/Millie’s first-use damage, same-battle blocking and new-battle reset, plus Shin’s repeat availability through victory and field return. Annallee’s first song passed the same-save 287-command native comparison with both SCPH-1001 and the supplied actual SCPH-5501 firmware: a matched 30-second wait contains song-correlated PCM on v1.3 and exact silence on vanilla. The other three tracks have routing and decoded-asset verification, rather than native scene replays.
 
@@ -53,13 +106,13 @@ Diagnostics and resource-planning comparisons have documented AI, targeting, sta
 
 ## Full GS2 Bug Fix Patch v2.02.078 compatibility
 
-The optional default profile passed Linux data composition across **1,090 file payloads, 17 disc-address tables and 35 PPFs**, retaining all 1,215 Rebalanced edits. A combined mechanics build completed overdue Radat and an ordinary save; the final corrected combined image cold-loaded that save, retained flags/party and allowed field movement.
+The optional default profile passed Linux data composition across **1,090 file payloads, 17 disc-address tables and 35 PPFs**, retaining all 1,226 Rebalanced edits. Historically, a v1.3 combined mechanics build completed overdue Radat and an ordinary save. The current v1.4 combined image cold-loaded that same save with flags/party intact and field movement working.
 
 Apply **clean original → Rebalanced → optional upstream tool**, keeping **Kindness Penalty**. The full pack remains external; standalone Rebalanced includes only its documented Kindness repair and four canonical music repairs. Windows installer execution, alternate options and every upstream fix are not certified. See [COMPATIBILITY.md](COMPATIBILITY.md) for exact evidence and limits.
 
 ## Screenshots
 
-The existing [16-photo gallery](media/README.md) and **eight-photo 9:16 collage** are a **v1.1 archive**, captured in Linux with normal controller input. They may contain location spoilers and older rune values; use the v1.3 values above. No new images or GIFs accompany this release.
+The existing [16-photo gallery](media/README.md) and **eight-photo 9:16 collage** are a **v1.1 archive**, captured in Linux with normal controller input. They may contain location spoilers and older rune values; use the v1.4 values above. No new images or GIFs accompany this release.
 
 ![Eight-photo portrait collage — v1.1 archive](media/Suikoden-II-Rebalanced-v1.1-Photo-Collage.png)
 

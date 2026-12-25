@@ -1,4 +1,4 @@
-SUIKODEN II: REBALANCED v1.3
+SUIKODEN II: REBALANCED v1.4
 By RetchERezzed
 
 
@@ -11,7 +11,42 @@ slots, personal-rune adjustments and stronger coefficients for 14 Unite families
 are retained alongside the documented Kindness, text, Potch and HQ repairs.
 README_EVERY_CHANGE.txt records exact vanilla-to-patch changes.
 
-NEW IN v1.3
+CURRENT v1.4 NATIVE CHECKS
+
+Badeaux's actual three-crystal award passed in native Linux Beetle with the
+supplied SCPH-5501 firmware. Normal party assembly put Shiro beside Riou; the
+original recruitment event granted three crystals and set its one-time flags.
+An ordinary Forest Village inn save, fresh emulator/BIOS/disc startup and normal
+file load retained all three, the recruitment flags and working field movement.
+The original downloaded card was preserved. Full three-beast recruitment routes
+were not played; their 3 -> 2 -> 1 -> 0 consumption protocol is separately
+verified with actual native instructions, as described below.
+
+The reported Shiki hang was not reproduced on the selected ordinary checkpoint.
+Paired Linux Beetle runs on v1.3 and final v1.4 completed the third cookoff,
+quality100, judging46-36, victory, Shiki's special post-contest story and normal
+field movement. The original forty-minute challenge cooldown is unchanged.
+No freeze-specific cooking repair was added. These selected runs do not diagnose
+the reporter's unknown save/emulator/build or certify every cooking scenario.
+
+NEW IN v1.4
+
+Badeaux's original award now attempts to grant three Listening Crystals instead
+of two, using the existing key-item allocator and insertion function. The gift
+message now reads "Received three Listening Crystals."
+
+The native availability check defers clearing the selected availability bit
+on first use while at least three crystals remain. Consumption takes three to two,
+two to one and one to zero. Existing zero-, one- and two-crystal saves keep the
+original behavior. No new save flag, counter, inventory slot or duplicate-award
+mechanism is added. Existing full-inventory/partial-grant behavior is retained;
+leave at least three key-item slots free before receiving the gift.
+
+This applies when the original gift has not yet been collected. It does not add
+a crystal retroactively to saves that already received Badeaux's reward. It
+does not bypass other beast-specific story, party, choice or recruitment guards.
+
+RETAINED FROM v1.3
 
 Four existing music streams now have matching CD-XA file-number metadata:
 Annallee Song, War Theme 1, War Theme 3 and Chant Song. The audio samples and
@@ -42,7 +77,7 @@ Two verified Headquarters exit-preload repairs are retained.
 
 PACKAGE CONTENTS
 
-  Suikoden-II-Rebalanced-v1.3.xdelta
+  Suikoden-II-Rebalanced-v1.4.xdelta
   README.txt
   README_EVERY_CHANGE.txt
 
@@ -71,20 +106,20 @@ Linux: sha256sum "original.bin"
 Apply the patch using a NEW output filename
 
 Linux:
-xdelta3 -d -s "original.bin" "Suikoden-II-Rebalanced-v1.3.xdelta" "Suikoden II Rebalanced v1.3.bin"
+xdelta3 -d -s "original.bin" "Suikoden-II-Rebalanced-v1.4.xdelta" "Suikoden II Rebalanced v1.4.bin"
 
 Windows PowerShell with xdelta3.exe beside the patch:
-.\xdelta3.exe -d -s "original.bin" "Suikoden-II-Rebalanced-v1.3.xdelta" "Suikoden II Rebalanced v1.3.bin"
+.\xdelta3.exe -d -s "original.bin" "Suikoden-II-Rebalanced-v1.4.xdelta" "Suikoden II Rebalanced v1.4.bin"
 
 Patched BIN SHA-256:
-5a5d01a66dd4b105463ee63201c9b193ddcb9bb53d8fe591cab582dca5a33120
+d266e4c27f1d1e5eb24e742d9e8dc7031b1725655e3563b37d51300be113debf
 
 Patch SHA-256:
-41c1b33ab8a6e760402729e79dabe138764daa0a560420c3efcac19b8018e2b3
+844ef181662874846619d68c00b09cd28bd95a89e3ddbb78abac2d4f106aade5
 
 Copy the original CUE to a separate file beside the new BIN. In that copied
 CUE only, change its FILE entry to:
-FILE "Suikoden II Rebalanced v1.3.bin" BINARY
+FILE "Suikoden II Rebalanced v1.4.bin" BINARY
 
 Keep the original TRACK and INDEX lines and launch the copied CUE
 Do not replace or patch over your clean original
@@ -92,12 +127,12 @@ Do not replace or patch over your clean original
 EXISTING SAVES AND UPGRADES
 
 Apply this complete patch to the clean original, including when upgrading.
-Do not apply it over v1.0, v1.1 or v1.2.
+Do not apply it over any earlier Rebalanced or already patched image.
 
 A new game is recommended for the complete rebalance. Vanilla saves store
 their own growth/rune-slot table. Disc patching does not migrate that table
 or retroactively replace earned stats. Previously correctly migrated
-Rebalanced cards already have the matching growth/slot configuration; v1.3
+Rebalanced cards already have the matching growth/slot configuration; v1.4
 does not add another growth-table change. Migration tools are not in this ZIP.
 
 Restart the emulator on the new CUE and use ordinary in-game saves
@@ -105,12 +140,30 @@ Do not carry emulator save states across versions
 
 VERIFICATION AND LIMITS
 
+The v1.4 release passes independent native-instruction checks: 13,576 flag
+handler cases, 360 actual-dispatcher cases and 31 consumer sequences across all
+three affected area modules. These check the actual native grant/allocator/item
+insertion/removal and 3 -> 2 -> 1 -> 0 progression, plus legacy inventory paths.
+Synthetic scene objects in instruction tests do not substitute for campaign play.
+The compacted flag handlers reuse only their original executable code region;
+native entrypoints, dispatch pointers and save format remain unchanged.
+
+The optional full default GS2 composition was rechecked on v1.4 across 1,090
+payloads, 17 tables and 35 PPFs, retaining all 1,226 Rebalanced edits. The exact
+combined image cold-loaded an ordinary post-Radat card in headless Linux
+PCSX-Redux/OpenBIOS, retained quest flags/party and allowed field movement.
+All campaign card blocks stayed identical. The owned emulator was deliberately
+stopped and reaped after the completed observations. This is a bounded cold-load
+regression, not a new full quest/boss run or Windows-installer certification.
+
 The patch encodes identically twice and decodes to the exact BIN
-hash. The 1,215 logical edits and 4,243 XA sector repairs are guarded by original
+hash. The 1,226 logical edits and 4,243 XA sector repairs are guarded by original
 hashes and bytes. The whole-disc audit verifies checksums, unchanged layout
 and every unlisted raw byte. The separate ledger lists all exact changes.
 
-Native Linux PCSX-Redux observed actual Meg 300% and Millie 200% first-use
+HISTORICAL v1.3 TESTS - RETAINED MECHANICS AND MUSIC
+
+The v1.3 native Linux PCSX-Redux tests observed actual Meg 300% and Millie 200% first-use
 damage, same-battle menu blocking and new-battle reset. Shin remained able
 to execute Spider Slay twice. Both first fights reached victory, rewards and
 field movement. Damage observations were checked against actual complete
@@ -148,6 +201,9 @@ recruitment/loadout/Unite variant, a full campaign, endings and real hardware
 are not certified. Downloaded saves have unknown prior training/editing history.
 
 Full GS2 Bug Fix Patch v2.02.078 compatibility
+
+Current v1.4 composition and cold-load evidence are described above.
+The following longer quest trial is historical v1.3 evidence.
 
 The optional full default profile was composed from the actual upstream patch
 data in Linux. Independent candidate02 checks verify all 1,090 file payloads,
