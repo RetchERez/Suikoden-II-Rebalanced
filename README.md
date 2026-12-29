@@ -123,3 +123,7 @@ The [older v1.1 gallery](media/ARCHIVE-v1.1.md) remains available separately.
 For a bug report, include emulator/version, location, party/levels, equipment/runes, save origin, patched BIN hash and reproduction steps.
 
 The representative save-based review covers Mist Shade, Sword and Abomination, alongside qualified earlier encounter evidence. The target remains moderate challenge, varied parties and no extra grinding. No enemy or boss numerical/AI changes were made. Abomination was a difficult, healing-intensive win; source equipment, empty rune slots, legacy growth tables and a conservative player policy limit the inference. These results support retaining the current numbers for public testing; they do not certify moderate difficulty across the whole game or every party.
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
