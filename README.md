@@ -6,6 +6,12 @@ By RetchERezzed
 
 A combat rebalance for the original USA PlayStation release, intended to make more party choices useful while keeping resource management relevant.
 
+<p align="center">
+<img src="media/v1.4/06-Shiro-Party.png" alt="Suikoden II: Rebalanced, picture 1" width="32%">
+<img src="media/v1.4/14-Greenhill-Battle.png" alt="Suikoden II: Rebalanced, picture 2" width="32%">
+<img src="media/v1.4/08-Viki-Teleportation.png" alt="Suikoden II: Rebalanced, picture 3" width="32%">
+</p>
+
 ## New in v1.4
 
 Badeaux's original award now attempts to grant three Listening Crystals instead
